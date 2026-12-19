@@ -38,12 +38,6 @@ I want to explore medical imaging, software development, early diagnosis and tec
 - Programming logic and problem-solving
 - Engineering, mathematics and biological sciences
 
-## Projects
-
-I use this space to share my academic projects, practice programming and document my progress in biomedical engineering.
-
-- [Minicurso LASEC](https://github.com/caroline-miranda/minicurso_lasec)
-
 ## Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-64CCC5?style=flat-square&logo=linkedin&logoColor=64CCC5&labelColor=21262D)](https://www.linkedin.com/in/carolinemqsmiranda/)
